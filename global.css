@@ -1,0 +1,38 @@
+/*style dla aplikacji pogodowej*/
+.weather-app .top { display: flex; flex-direction: column; gap: 8px; align-items: stretch; }
+.weather-app .top h1 { margin: 0 0 6px 0; font-size: 1.6rem; }
+.weather-app .search { display:flex; gap:8px; }
+.weather-app .search input { flex:1; padding:8px; font-size:1rem; }
+.weather-app .search button { padding:8px 12px; }
+.loading { color:#007bff; }
+.error { color:#b00020; }
+.content { margin-top:16px; display:flex; flex-direction:column; gap:16px; }
+.current { display:flex; justify-content:space-between; align-items:center; padding:12px; border-radius:8px; background: linear-gradient(180deg,#f4f7fb,#ffffff); box-shadow:0 1px 4px rgba(0,0,0,0.06); }
+.current .temp { font-size:2rem; font-weight:600; }
+.current .meta { color:#555; font-size:0.95rem; }
+.current .icon { font-size:3rem; }
+.forecast .days { display:grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap:12px; }
+.day-card { display:flex; justify-content:space-between; align-items:center; padding:10px; border-radius:8px; background:#fff; border:1px solid #eee; }
+.day-card .date { font-weight:600; }
+.day-card .temps { color:#444; }
+
+/* style dla prognozy godzinowej */
+.hourly { margin-top:12px; }
+.hourly-inner { display:flex; gap:8px; overflow-x:auto; padding:8px 4px; }
+.hour-card { min-width:86px; flex:0 0 auto; background:#fff; border:1px solid #eee; border-radius:8px; padding:8px; text-align:center; }
+.hour-card .hour-time { font-size:0.85rem; color:#333; margin-bottom:6px; }
+.hour-card .hour-icon { font-size:1.6rem; margin-bottom:6px; }
+.hour-card .hour-temp { font-weight:600; }
+.hour-card .hour-wind { font-size:0.85rem; color:#666; }
+
+/* przycisk */
+.current { position:relative; padding-bottom:44px; }
+.full-forecast-btn { position:absolute; left:12px; bottom:10px; background:transparent; border:1px solid rgba(0,0,0,0.08); padding:6px 10px; border-radius:6px; cursor:pointer; font-size:0.9rem; }
+.full-forecast-btn:hover { background:rgba(0,0,0,0.03); }
+
+@media (max-width:600px) {
+	.current { flex-direction:column; align-items:flex-start; gap:8px; padding-bottom:18px; }
+	.day-card { flex-direction:column; align-items:flex-start; gap:6px; }
+	.full-forecast-btn { position:static; margin-top:8px; }
+}
+
